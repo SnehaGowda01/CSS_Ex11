@@ -1,0 +1,81 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f2f2f2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  height: 100vh;
+  padding-top: 50px;
+  overflow: hidden;
+}
+
+/* Heading */
+.task-title {
+  color: #4b0082;
+  font-size: 36px;
+  font-weight: bold;
+  margin-bottom: 60px;
+}
+
+/* First blur text section */
+.blur-wrapper {
+  position: relative;
+  background: #fff;
+  border-radius: 12px;
+  padding: 50px 100px;
+  margin-bottom: 80px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Blurred background text */
+.blurred {
+  position: absolute;
+  top: 60px;
+  left: 15px; 
+  right: 0;
+  text-align: center;
+  font-size: 120px;
+  font-weight: bold;
+  color: black;
+  filter: blur(6px);
+  opacity: 0.6;
+  z-index: 1;
+}
+
+/* Clear front text */
+.clear {
+  position: relative;
+  font-size: 100px;
+  color: black;
+  z-index: 2;
+  line-height: 1;
+  /* transform: translateX(-20px 30px); */
+}
+
+/* Second blur-only text section */
+.only-blur-wrapper {
+  background: black;
+  border-radius: 12px;
+  padding: 50px 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 60px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Blurred white text */
+.only-blur {
+  font-size: 70px;
+  font-weight: bold;
+  color: white;
+  filter: blur(8px);
+  opacity: 0.9;
+  letter-spacing: 3px;
+  line-height: 1;
+  text-align: center;
+}
